@@ -87,6 +87,7 @@ SELECT
         RANGE BETWEEN INTERVAL '29' DAY PRECEDING AND CURRENT ROW
     ) / 1e9 AS last30DayVolumeInBillions,
 
+    -- Estimated annualized fee run rate: trailing 30-day fees multiplied by 12.
     SUM(platformFeesByAssetType) OVER (
         ORDER BY day
         RANGE BETWEEN INTERVAL '29' DAY PRECEDING AND CURRENT ROW

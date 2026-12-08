@@ -9,15 +9,17 @@ The dashboard is designed to track OpenSea’s evolution from a single-market NF
 ---
 
 ## :camera_flash: Snapshot 
+
+The **estimated annualized fee run rate** multiplies trailing 30-day fees by 12. It assumes a 0.825% platform fee on token trading volume and uses source-reported fee fields for NFT trades and mints. It is not a forecast of earnings.
 <img width="3734" height="3510" alt="image" src="https://github.com/user-attachments/assets/3f507ac3-e03a-450a-8c1d-473944d95c09" />
 
 ---
 
 ## 🔍 Query Breakdown
 
-### 1. OpenSea Annualized Revenue:
+### 1. Estimated Annualized Fee Run Rate
 
-* Projects yearly earnings by calculating 30-day rolling platform fees across all supported chains.
+* Annualizes the trailing 30 days of fees across the covered data sources. Changing volumes or fee schedules can materially change the estimate.
 
 ### 2. OpenSea Cumulative:
 
